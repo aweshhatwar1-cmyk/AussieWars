@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101a20">
+  <title>AUSSIEWAR — Phase 1</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game">
+    <canvas id="world"></canvas>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">A</span><div><b>AUSSIEWAR</b><small>MAHARASHTRA • PHASE 1</small></div></div>
+      <div class="top-status"><span class="live-dot"></span> EXPLORATION BUILD</div>
+    </header>
+
+    <section class="location-card">
+      <small>YOU ARE EXPLORING</small>
+      <strong id="locationName">BHANDARA</strong>
+      <span>MAHARASHTRA REGION</span>
+    </section>
+
+    <div class="help-chip" id="helpChip">Drag to look • Use joystick to move</div>
+    <div class="crosshair"><i></i><i></i></div>
+
+    <div class="bottom-left">
+      <div class="player-tag"><span class="avatar-dot"></span><div><b>PLAYER 01</b><small>SCOUT</small></div></div>
+      <div class="health-wrap"><div class="health-label"><span>HEALTH</span><b>100</b></div><div class="health-track"><i></i></div></div>
+      <div class="joystick" id="joystick"><div class="joy-ring"></div><div class="joy-knob" id="joyKnob"></div></div>
+      <span class="move-label">MOVE</span>
+    </div>
+
+    <div class="bottom-right">
+      <div class="mini-map"><div class="map-title">REGION MAP</div><div class="map-shape"><span class="map-pin"></span><span class="map-city">B</span></div><small>BHANDARA SECTOR</small></div>
+      <button class="action-btn" id="resetView" aria-label="Reset camera">↻<small>VIEW</small></button>
+    </div>
+    <div id="loading" class="loading"><div class="loader"></div><b>LOADING AUSSIEWAR</b><small>BUILDING MAHARASHTRA WORLD</small></div>
+    <div id="error" class="error hidden"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
